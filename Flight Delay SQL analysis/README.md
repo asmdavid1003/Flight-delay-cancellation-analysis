@@ -2,113 +2,134 @@
 
 ## Project Overview
 
-This project analyzes airline flight performance data
-using SQL in MySQL Workbench.
+This project analyzes airline flight performance data using MySQL, Python, and Power BI. The objective was to identify operational trends related to flight delays, airport performance, and cancellations through data analysis and visualization.
 
-A project I have picked up by techlao from his course
+The project demonstrates the complete analytics workflow:
 
-The goal of this project was to identify:
-- Airline delay patterns
-- Airport delay trends
-- Time-based delay behavior
-- Flight cancellation rates
-- Overall airline performance
+* Data import and validation
+* SQL analysis and reporting
+* Python data visualization
+* Power BI dashboard development
+* Business insight generation
+* GitHub project documentation
 
 ---
 
 ## Tools Used
 
-- MySQL Workbench
-- SQL
-- CSV Dataset
-- Python (pandas + matplotlib)
-- Power BI Dashboard
+### Database & Querying
+
+* MySQL
+* MySQL Workbench
+* SQL
+
+### Data Analysis & Visualization
+
+* Python
+* pandas
+* matplotlib
+
+### Business Intelligence
+
+* Power BI
+
+### Version Control & Documentation
+
+* GitHub
+* Markdown
 
 ---
 
 ## Dataset Information
 
-The dataset contains 120 flight records with:
-- Airline information
-- Departure airports
-- Destination airports
-- Scheduled departure times
-- Actual departure times
-- Departure delays
-- Cancellation status
+The dataset contains 120 flight records and includes:
+
+* Flight ID
+* Airline
+* Origin Airport
+* Destination Airport
+* Scheduled Departure Time
+* Actual Departure Time
+* Departure Delay
+* Cancellation Status
 
 ---
 
-## SQL Concepts Used
+## SQL Analysis Performed
 
-This project utilized:
+### Data Validation
 
-- SELECT statements
-- WHERE filtering
-- GROUP BY
-- ORDER BY
-- CASE statements
-- Aggregate functions
-- AVG()
-- COUNT()
-- SUM()
-- CAST()
-- ROUND()
+* Verified successful CSV import
+* Validated row counts
+* Identified missing values
+* Verified cancellation records
+
+### Business Analysis
+
+* Average Delay by Airline
+* Average Delay by Airport
+* Average Delay by Time Period
+* Airline Cancellation Rates
+* Final Airline Performance Summary
+
+### SQL Concepts Used
+
+* SELECT
+* WHERE
+* GROUP BY
+* ORDER BY
+* CASE Statements
+* Aggregate Functions
+* COUNT()
+* SUM()
+* AVG()
+* CAST()
+* ROUND()
 
 ---
 
-## Analysis Performed
+## Python Visualizations
 
-### 1. Airline Delay Analysis
-Calculated average departure delays by airline.
+Python was used to connect directly to MySQL and create analytical visualizations using pandas and matplotlib.
 
-### 2. Airport Delay Analysis
-Identified airports with the highest average delays.
+### Visualizations Created
 
-### 3. Time of Day Analysis
-Grouped flights into Morning, Afternoon, and Evening
-to analyze delay trends.
+1. Average Delay by Airline
+2. Cancellation Rate by Airline
+3. Average Delay by Airport
+4. Average Delay by Time Period
 
-### 4. Cancellation Analysis
-Calculated cancellation totals and cancellation rates
-for each airline.
+These visualizations helped transform SQL query results into business-friendly charts.
 
-### 5. Final Dashboard Summary
-Combined airline performance metrics into one final
-summary query.
+---
+
+## Power BI Dashboard
+
+A Power BI dashboard was developed to provide an executive-level view of flight operations.
+
+### Dashboard KPIs
+
+* Total Flights
+* Average Delay
+* Cancelled Flights
+
+### Dashboard Visuals
+
+* Average Delay by Airline
+* Average Delay by Airport
+* Flight Cancellation Distribution
+
+The dashboard allows users to quickly identify operational trends and compare airline performance.
 
 ---
 
 ## Key Findings
 
-- Some airlines experienced significantly higher
-  average delays than others.
-
-- Delay patterns varied depending on the time of day.
-
-- Certain airports showed consistently higher
-  delay averages.
-
-- Cancellation rates differed across airlines.
-
----
-
-## Data Cleaning Process
-
-To preserve missing values from the CSV file,
-all columns were initially imported as VARCHAR.
-
-SQL functions such as:
-- CAST()
-- CASE
-- ROUND()
-- AVG()
-
-were later used during analysis to convert text
-values into usable numbers and categories.
-
-This process helped prevent data import issues
-related to NULL values and blank cells.
+* Average departure delay across all flights was approximately 28 minutes.
+* Certain airlines experienced significantly higher delays than others.
+* Airport performance varied considerably across origin locations.
+* 11 flights were cancelled within the dataset.
+* Delay patterns differed depending on the time of day.
 
 ---
 
@@ -121,7 +142,7 @@ Flight_Delay_Project
 │   └── flights_data_100plus.csv
 
 │── sql
-│   └── 01_database_setup.sql
+│   ├── 01_database_setup.sql
 │   ├── 02.1_table_schema.sql
 │   ├── 02.2_table_schema.sql
 │   ├── 03_data_import.sql
@@ -133,12 +154,30 @@ Flight_Delay_Project
 │   ├── 09_time_delay_analysis.sql
 │   ├── 10_cancellation_rate.sql
 │   ├── 11_final_dashboard.sql
-│   └── About the project  
+│   └── About the project
+
+│── python
+│   ├── flight_analysis.py
+│   ├── cancellation_chart.py
+│   ├── airport_delay_chart.py
+│   └── time_period_chart.py
+
+│── python_graphics
+│   ├── 01_average_delay_by_airline.png
+│   ├── 02_cancellation_rate.png
+│   ├── 03_airport_delay_analysis.png
+│   └── 04_time_period_delay.png
+
+│── python_screenshots
+│   ├── 01_python_execution.png
+│   ├── 02_python_cancellation_execution.png
+│   ├── 03_python_airport_execution.png
+│   └── 04_python_time_period_execution.png
 
 │── screenshots
 │   ├── 01_database_setup.png
 │   ├── 02.1_table_schema.png
-│   │── 02.2_table_schema.png
+│   ├── 02.2_table_schema.png
 │   ├── 03.1_data_import.png
 │   ├── 03.2_data_import.png
 │   ├── 04_total_rows.png
@@ -148,6 +187,37 @@ Flight_Delay_Project
 │   ├── 08_airport_delay_analysis.png
 │   ├── 09_time_delay_analysis.png
 │   ├── 10_cancellation_rate.png
-│   └── 11_final_dashboard.png
+│   ├── 11_final_dashboard.png
+│   └── 13_powerbi_dashboard.png
+
+│── Flight_Delay_Dashboard.pbix
 
 │── README.md
+```
+
+---
+
+## Skills Demonstrated
+
+* SQL Querying
+* Database Design
+* Data Cleaning
+* Data Validation
+* Business Analysis
+* Data Visualization
+* Python Programming
+* Power BI Dashboard Development
+* KPI Reporting
+* GitHub Documentation
+
+---
+
+## Author
+
+David Sungmin An
+
+Bachelor of Science in Business Computer Information Systems
+
+University of North Texas
+
+May 2026
